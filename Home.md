@@ -32,7 +32,7 @@ Die vier Säulen des Vibe Learning[[1](https://basescripts.com/what-is-vibe-lear
 
 ### **Folie 5: KI als Lernpartner - 4 Dimensionen**
 Praktische Anwendungen[[1](https://basescripts.com/what-is-vibe-learning)]:
-- **Sokrates-Dialog**: KI als Denkpartner
+- **Sokratischer Dialog**: KI als Denkpartner
 - **Intuitiver Forscher**: Informationssynthese
 - **Projektmanager & Co-Pilot**: Strukturierung
 - **Metakognitiver Spiegel**: Selbstreflexion
